@@ -3,10 +3,17 @@
   "message": "PR Kak Alif",
   "assignments": [
     {
-      "id": "alif-20261225-silogisme",
-      "title": "Posttest Silogisme",
+      "id": "alif-20261225-baca-modul",
+      "title": "Baca Modul Silogisme Lengkap",
       "priority": "PR",
-      "instruction": "Pelajari modul silogisme, lalu kerjakan posttest secara mandiri."
+      "instruction": "Baca dan pahami modul silogisme 47 halaman sebelum mengerjakan Posttest 02."
+    },
+    {
+      "id": "alif-20261225-silogisme",
+      "title": "Posttest 02 — Silogisme",
+      "priority": "PR",
+      "instruction": "Kerjakan setelah membaca modul silogisme. Kunci untuk membuka posttest: sudahbelajar2.",
+      "file": "posttest-02-silogisme.html"
     },
     {
       "id": "alif-20261225-tryout01",
