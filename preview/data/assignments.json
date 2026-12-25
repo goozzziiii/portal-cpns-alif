@@ -1,5 +1,19 @@
 {
   "schemaVersion": 1,
-  "message": "Belum ada tugas aktif.",
-  "assignments": []
+  "message": "PR Kak Alif",
+  "assignments": [
+    {
+      "id": "alif-20261225-silogisme",
+      "title": "Posttest Silogisme",
+      "priority": "PR",
+      "instruction": "Pelajari modul silogisme, lalu kerjakan posttest secara mandiri."
+    },
+    {
+      "id": "alif-20261225-tryout01",
+      "title": "Tryout 01",
+      "priority": "PR",
+      "instruction": "Kerjakan seluruh soal tryout secara mandiri.",
+      "file": "tryout-01.html"
+    }
+  ]
 }
